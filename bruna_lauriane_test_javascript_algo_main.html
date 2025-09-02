@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <SCRIPT LANGUAGE="Javascript" SRC="bruna_lauriane_test_javascript_algo_ex1.js"> </SCRIPT>
+    <SCRIPT LANGUAGE="Javascript" SRC="bruna_lauriane_test_javascript_algo_ex2.js"> </SCRIPT>
+    <SCRIPT LANGUAGE="Javascript" SRC="bruna_lauriane_test_javascript_algo_ex3.js"> </SCRIPT>
+</head>
+<body>
+    <h1>Sudoku Grid</h1>
+    <div id="container"></div>
+    
+    <button onclick="checkSudoku()">Test doublon ?</button> <!--bouton pour lancer la vérification des lignes-->
+    <div id="messages"></div> <!--div pour afficher les messages d'erreur-->
+
+<script>
+function checkSudoku() {
+    console.log("=== Vérification des lignes ==="); //log pour la vérification des lignes
+    for (let i = 0; i < to_verify.length; i++) { //parcours chaque ligne du tableau to_verify
+        let valid = acceptIP_E2(to_verify[i]); //appel de acceptIP_E2 pour chaque ligne
+        if (!valid) {
+            console.error("Erreur dans la ligne", i + 1, ":", to_verify[i]); //message d'erreur si la ligne n'est pas valide via la console
+        }
+    }
+}
+</script>
+
+
+
+</body>
+</html>
+
+
